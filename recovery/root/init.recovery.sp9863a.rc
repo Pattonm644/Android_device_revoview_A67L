@@ -1,0 +1,21 @@
+on init
+    insmod /vendor/lib/modules/trusty.ko
+    insmod /vendor/lib/modules/trusty-irq.ko
+    insmod /vendor/lib/modules/trusty-log.ko
+    insmod /vendor/lib/modules/trusty-pm.ko
+    insmod /vendor/lib/modules/trusty-virtio.ko
+    insmod /vendor/lib/modules/trusty-ipc.ko
+    insmod /vendor/lib/modules/unisoc_iommu.ko
+    insmod /vendor/lib/modules/apsys-dvfs.ko
+    insmod /vendor/lib/modules/pwm-sprd.ko
+    insmod /vendor/lib/modules/lcd_info.ko
+    insmod /vendor/lib/modules/sprd_gsp.ko
+    insmod /vendor/lib/modules/sprd_drm.ko
+    insmod /vendor/lib/modules/sitronix_ts.ko
+    insmod /vendor/lib/modules/sdhci-sprd.ko
+    insmod /vendor/lib/modules/mmc_hsq.ko
+    insmod /vendor/lib/modules/mmc_swcq.ko
+    insmod /vendor/lib/modules/phy-sprd-sharkl3.ko
+    insmod /vendor/lib/modules/musb_hdrc.ko
+    insmod /vendor/lib/modules/musb_sprd.ko
+    insmod /vendor/lib/modules/sc27xx_typec.ko
