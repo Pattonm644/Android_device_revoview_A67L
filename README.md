@@ -1,1 +1,1 @@
-# Android_device_revoview_A67L
+https://notebook.google.com/notebook/2e840c2b-acab-4187-ab6c-69c83b69ffa4# Android_device_revoview_A67L
